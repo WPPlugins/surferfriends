@@ -1,25 +1,26 @@
-=== Surferfriends ===
+=== Surferfriends – Surf, Don't Scroll ===
 Contributors: bonlifeschweiz
-Tags: woocommerce, shop, animation, product browsing, ecommerce
+Tags: woocommerce, sales, engagement, animation, product showcase
 Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Animated characters fly over your shop's products and guide visitors from item to item. Connects your shop to the Surferfriends service.
+Surf, don't scroll! Animated characters fly over your products or videos automatically, made to keep visitors browsing longer.
 
 == Description ==
 
-Surferfriends makes browsing your shop fun. Animated characters fly automatically over your products, one after another. Visitors press ENTER to open the product they like.
+For over 20 years we have been talking about surfing the internet, but really we search and scroll. Surferfriends brings back real surfing: easy and automatic. Characters fly over your products or videos, one after another. Visitors sit back and press ENTER when they like something.
 
 This plugin connects your WordPress or WooCommerce shop to the Surferfriends service. You enter your licence key once, and the plugin adds the Surferfriends script to the public pages of your shop. It works with any theme.
 
 **Features**
 
 * Characters fly over the products of any shop page, automatically detected
-* Visitors press ENTER to open the product shown
+* Also works on video galleries made of linked preview pictures (not on embedded video players)
+* Visitors press ENTER to open the product or video shown
 * You choose which characters your visitors see
 * Your own logo can fly along as a character
 * Available in 40+ languages
@@ -80,10 +81,16 @@ Use the cancellation page at [surferfriends.com/kuendigung.html](https://surferf
 
 == Changelog ==
 
+= 1.0.1 =
+* New name line and description. No functional changes.
+
 = 1.0.0 =
 * First release.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+New name line and description only.
 
 = 1.0.0 =
 First release.

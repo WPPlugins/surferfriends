@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name:       Surferfriends
+ * Plugin Name:       Surferfriends – Surf, Don't Scroll
  * Plugin URI:        https://surferfriends.com/
  * Description:       Animated characters fly over your shop's products and guide visitors from item to item. Connects your shop to the Surferfriends service with a licence key.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            Bonlife Schweiz
@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SURFERFRIENDS_VERSION', '1.0.0' );
+define( 'SURFERFRIENDS_VERSION', '1.0.1' );
 define( 'SURFERFRIENDS_SCRIPT_URL', 'https://surferfriends.com/surferfriends.js' );
 define( 'SURFERFRIENDS_OPTION', 'surferfriends_settings' );
 
